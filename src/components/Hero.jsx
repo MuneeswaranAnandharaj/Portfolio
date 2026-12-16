@@ -192,62 +192,66 @@ export default function Hero() {
         >
           {/* Orbital Hologram Avatar Showcase */}
           <div className="orbital-hologram-showcase">
-            <div className="hologram-ambient-aura" />
+            <div className="orbital-stage">
+              <div className="hologram-ambient-aura" />
 
-            {/* Rotating Cyber Orbital Rings */}
-            <div className="orbital-ring orbital-ring-outer" />
-            <div className="orbital-ring orbital-ring-inner" />
-            <div className="orbital-ring orbital-ring-pulse" />
+              {/* Rotating Cyber Orbital Rings */}
+              <div className="orbital-ring orbital-ring-outer" />
+              <div className="orbital-ring orbital-ring-inner" />
+              <div className="orbital-ring orbital-ring-pulse" />
 
-            {/* Circular Portrait Frame */}
-            <div className="orbital-core-portrait">
-              <div className="orbital-portrait-border">
-                <img
-                  src={personalInfo.avatarUrl}
-                  alt={personalInfo.name}
-                  className="orbital-avatar-img"
-                />
-                <div className="orbital-portrait-overlay" />
-              </div>
+              {/* Circular Portrait Frame */}
+              <div className="orbital-core-portrait">
+                <div className="orbital-portrait-border">
+                  <img
+                    src={personalInfo.avatarUrl}
+                    alt={personalInfo.name}
+                    className="orbital-avatar-img"
+                  />
+                  <div className="orbital-portrait-overlay" />
+                </div>
 
-              {/* Status Pill on Avatar */}
-              <div className="orbital-status-pill">
-                <span className="beacon-indicator">
-                  <span className="beacon-core" />
-                  <span className="beacon-wave" />
-                </span>
-                <span>Active • Open to Work</span>
+                {/* Status Pill on Avatar */}
+                <div className="orbital-status-pill">
+                  <span className="beacon-indicator">
+                    <span className="beacon-core" />
+                    <span className="beacon-wave" />
+                  </span>
+                  <span>Active • Open to Work</span>
+                </div>
               </div>
             </div>
 
             {/* Floating Tech Badges */}
-            <motion.div
-              className="orbital-chip chip-left"
-              animate={{ y: [0, -8, 0] }}
-              transition={{ duration: 3.8, repeat: Infinity, ease: 'easeInOut' }}
-            >
-              <div className="orbital-chip-icon ice-blue">
-                <FiLayers />
-              </div>
-              <div className="orbital-chip-info">
-                <strong>Founder @ Happy'S</strong>
-                <span>Software &amp; Digital Solutions</span>
-              </div>
-            </motion.div>
+            <div className="orbital-chips-container">
+              <motion.div
+                className="orbital-chip chip-left"
+                animate={{ y: [0, -8, 0] }}
+                transition={{ duration: 3.8, repeat: Infinity, ease: 'easeInOut' }}
+              >
+                <div className="orbital-chip-icon ice-blue">
+                  <FiLayers />
+                </div>
+                <div className="orbital-chip-info">
+                  <strong>Founder @ Happy'S</strong>
+                  <span>Software &amp; Digital Solutions</span>
+                </div>
+              </motion.div>
 
-            <motion.div
-              className="orbital-chip chip-right"
-              animate={{ y: [0, 8, 0] }}
-              transition={{ duration: 4.2, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }}
-            >
-              <div className="orbital-chip-icon electric-blue">
-                <FiAward />
-              </div>
-              <div className="orbital-chip-info">
-                <strong>IJIRT Published</strong>
-                <span>NLP & BERT Research</span>
-              </div>
-            </motion.div>
+              <motion.div
+                className="orbital-chip chip-right"
+                animate={{ y: [0, 8, 0] }}
+                transition={{ duration: 4.2, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }}
+              >
+                <div className="orbital-chip-icon electric-blue">
+                  <FiAward />
+                </div>
+                <div className="orbital-chip-info">
+                  <strong>IJIRT Published</strong>
+                  <span>NLP & BERT Research</span>
+                </div>
+              </motion.div>
+            </div>
           </div>
 
           {/* Interactive Code Terminal */}
